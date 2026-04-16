@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Dark background base -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#000000" />
+        </shape>
+    </item>
+
+    <!-- The Hurricane Image with a tiny tint to force refresh -->
+    <item>
+        <bitmap
+            android:src="@drawable/hurricane"
+            android:alpha="210"
+            android:tint="#01FFFFFF"
+            android:gravity="fill" />
+    </item>
+
+    <!-- Subtle Weather Overlays -->
+    <item android:top="100dp">
+        <shape>
+            <gradient
+                android:type="radial"
+                android:gradientRadius="400dp"
+                android:startColor="#15FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:centerX="0.5"
+                android:centerY="0.3" />
+        </shape>
+    </item>
+</layer-list>

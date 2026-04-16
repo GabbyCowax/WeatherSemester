@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "101955163818",
+    "project_id": "weather-semester",
+    "storage_bucket": "weather-semester.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:101955163818:android:4620c1b8c0b820e54d62d3",
+        "android_client_info": {
+          "package_name": "com.example.weathersemester"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmBJwiimmAqcuBKpzynT0z1f_yY5d3sUI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

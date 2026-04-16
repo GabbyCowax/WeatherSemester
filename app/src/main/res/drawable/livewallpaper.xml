@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Dark background base -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#000000" />
+        </shape>
+    </item>
+
+    <!-- Your background image with higher opacity to make it more visible -->
+    <item>
+        <bitmap
+            android:src="@drawable/hurricane"
+            android:alpha="180"
+            android:gravity="fill" />
+    </item>
+
+    <!-- Overlays to maintain the weather theme (Moon and Clouds) -->
+
+    <!-- Moon Overlay - keeping it subtle -->
+    <item
+        android:top="60dp"
+        android:left="90dp"
+        android:width="50dp"
+        android:height="50dp">
+        <shape android:shape="oval">
+            <solid android:color="#40E1E3EB" />
+        </shape>
+    </item>
+
+    <!-- Cloud layer 1 - very subtle -->
+    <item android:top="100dp">
+        <shape>
+            <gradient
+                android:type="radial"
+                android:gradientRadius="350dp"
+                android:startColor="#10FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:centerX="0.3"
+                android:centerY="0.2" />
+        </shape>
+    </item>
+
+    <!-- Cloud layer 2 - very subtle -->
+    <item android:top="250dp">
+        <shape>
+            <gradient
+                android:type="radial"
+                android:gradientRadius="500dp"
+                android:startColor="#08FFFFFF"
+                android:endColor="#00FFFFFF"
+                android:centerX="0.8"
+                android:centerY="0.5" />
+        </shape>
+    </item>
+</layer-list>
